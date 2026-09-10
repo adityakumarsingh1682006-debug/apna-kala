@@ -1,20 +1,56 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+
+# 🧵 Apni Kala
+
+### Work That Comes Home.
+
+A social-impact platform connecting skilled home-based creators with businesses and customers.
+
+<br>
+
+<img src="https://img.shields.io/badge/Status-Prototype-success?style=for-the-badge">
+<img src="https://img.shields.io/badge/React-TypeScript-blue?style=for-the-badge&logo=react">
+<img src="https://img.shields.io/badge/Vite-Fast-purple?style=for-the-badge&logo=vite">
+<img src="https://img.shields.io/badge/Social%20Impact-Community-orange?style=for-the-badge">
+
 </div>
 
-# Run and deploy your AI Studio app
+---
 
-This contains everything you need to run your app locally.
+## 🌱 The Problem
 
-View your app in AI Studio: https://ai.studio/apps/6c8aa837-69f9-45d2-8280-a7bdef71ea88
+Millions of skilled people can create valuable products from home but face barriers such as:
 
-## Run Locally
+- Limited access to customers
+- Lack of digital skills
+- Difficulty finding reliable work
+- Inability to travel for employment
+- Limited visibility for their skills and products
 
-**Prerequisites:**  Node.js
+At the same time, businesses need reliable access to skilled creators for customized and handcrafted products.
 
+**Apni Kala connects these two sides.**
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+---
+
+## 💡 Our Solution
+
+**Apni Kala** is a digital platform designed to connect:
+
+```text
+        BUSINESSES
+            │
+            ▼
+      Create an Order
+            │
+            ▼
+     Smart Matching
+            │
+            ▼
+     SKILLED CREATOR
+            │
+            ▼
+       Make Product
+            │
+            ▼
+      Order Delivered
