@@ -1,0 +1,8 @@
+{
+  "name": "Apni Kala - Work That Comes Home",
+  "description": "Inclusive B2B work-distribution platform connecting skilled home-based makers, homemakers, and artisans with businesses for small-batch production.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

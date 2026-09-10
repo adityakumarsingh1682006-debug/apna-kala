@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary-earth: #88241D;
+    --color-primary-dark: #6D1B15;
+    --color-primary-light: #A3332B;
+    --color-terracotta: #C85A32;
+    --color-terracotta-light: #DE724B;
+    --color-terracotta-soft: #F6EAE4;
+    --color-bg-cream: #FAF7F2;
+    --color-surface-parchment: #F3EDE2;
+    --color-surface-card: #FFFFFF;
+    --color-text-charcoal: #251D1A;
+    --color-text-muted: #6B5E57;
+    --color-accent-green: #3B6B4C;
+    --color-accent-green-soft: #EBF3ED;
+    --color-border-subtle: #E8DFD3;
+  }
+
+  body {
+    background-color: var(--color-bg-cream);
+    color: var(--color-text-charcoal);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Lora', 'Plus Jakarta Sans', Georgia, serif;
+  }
+
+  .font-serif-brand {
+    font-family: 'Lora', serif;
+  }
+
+  .font-sans-ui {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+}
+
+/* Subtle Indian textile/craft geometry inspired watermarks */
+.bg-motif-subtle {
+  background-image: radial-gradient(#C85A3212 1px, transparent 1px), radial-gradient(#88241D0D 1px, #FAF7F2 1px);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+.bg-weave-pattern {
+  background-color: #FAF7F2;
+  background-image: repeating-linear-gradient(45deg, rgba(200, 90, 50, 0.02) 0, rgba(200, 90, 50, 0.02) 1px, transparent 0, transparent 50%),
+                    repeating-linear-gradient(-45deg, rgba(136, 36, 29, 0.02) 0, rgba(136, 36, 29, 0.02) 1px, transparent 0, transparent 50%);
+  background-size: 16px 16px;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F3EDE2;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4C7B5;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C85A32;
+}
+
+/* Keyframe animations */
+@keyframes pulseSubtle {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.85; transform: scale(0.98); }
+}
+
+.animate-pulse-subtle {
+  animation: pulseSubtle 3s ease-in-out infinite;
+}
+
+/* Custom interactive pill button styles */
+.btn-primary {
+  background-color: #88241D;
+  color: #FFFFFF;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-primary:hover {
+  background-color: #721C16;
+  transform: translateY(-1px);
+}
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-terracotta {
+  background-color: #C85A32;
+  color: #FFFFFF;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-terracotta:hover {
+  background-color: #B44D27;
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background-color: #F3EDE2;
+  color: #251D1A;
+  border: 1px solid #E4D9C8;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-secondary:hover {
+  background-color: #ECE2D4;
+  border-color: #D6C7B1;
+}
+
+/* Utility to ensure single line tags & tabs */
+.truncate-single {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
